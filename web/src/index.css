@@ -1,10 +1,6 @@
 @import "tailwindcss";
 @custom-variant hover (&:hover);
-@import "@fontsource/inter/400.css";
-@import "@fontsource/inter/500.css";
-@import "@fontsource/inter/600.css";
-@import "@fontsource/inter/700.css";
-@import "@fontsource/unbounded/800.css";
+@import "./fontfaces.css";
 @import "@fortawesome/fontawesome-svg-core/styles.css" layer(base);
 
 /* TGIANN look (docs/design.md): tokens, display font, vh scale. 10px = 1vh: every utility is in vh (tgiann-ui foundation). */
@@ -23,8 +19,8 @@
 }
 
 @theme inline {
-  --font-sans: "Inter", sans-serif;
-  --font-display: "Unbounded", "Inter", sans-serif;
+  --font-sans: "Inter Variable", sans-serif;
+  --font-display: "Unbounded Variable", "Inter Variable", sans-serif;
   --color-tgi-green: var(--green);
   --color-tgi-green-hover: var(--green-hover);
   --color-tgi-green-text: var(--green-text);
