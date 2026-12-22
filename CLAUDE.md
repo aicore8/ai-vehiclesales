@@ -1,6 +1,6 @@
 # ai-vehiclesales
 
-Player used car lots (port of qb-vehiclesales / qbx_vehiclesales): drive an owned vehicle onto a lot's sell spot and list it with a price and description, browse a lot's listings on a showroom screen, test drive a temporary copy, buy (the seller is paid at once or at the next login), take a listing back, or sell an owned vehicle straight to the dealer. Depends on ai-core (money, characters, panel, prompts) and ai-vehicles (the vehicles themselves); the dealer reads catalog prices from ai-vehicleshop when it runs.
+Player used car lots (port of qb-vehiclesales / qbx_vehiclesales): drive an owned vehicle onto a lot's sell spot and list it with a price and description, browse a lot's listings on a showroom screen, test drive a temporary copy, buy (the seller is paid at once or at the next login), take a listing back, or sell an owned vehicle straight to the dealer. Depends on ai-core (money, characters, panel), ai-lib's UI (prompts) and ai-vehicles (the vehicles themselves); the dealer reads catalog prices from ai-vehicleshop when it runs.
 
 ## Decisions
 
