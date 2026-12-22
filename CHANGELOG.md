@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.9](https://github.com/aicore8/ai-vehiclesales/compare/v0.1.8...v0.1.9) (2026-12-22)
+
+
+### Performance
+
+* **ui:** ship the variable Inter and Unbounded fonts, 11 font files instead of 64 ([7d73bbb](https://github.com/aicore8/ai-vehiclesales/commit/7d73bbb6e5fabe9ff97b89f9ac45c7ce54ec85f8))
+
+
+### Documentation
+
+* menus, prompts and progress come from ai-lib ([583a74b](https://github.com/aicore8/ai-vehiclesales/commit/583a74b745264ba4882fbdccdac68724ce06e717))
+* **rules:** match the note to the current code ([ee2cc06](https://github.com/aicore8/ai-vehiclesales/commit/ee2cc06e6683b19f41b3d4734863416e42a12984))
+
 ## [0.1.8](https://github.com/aicore8/ai-vehiclesales/compare/v0.1.7...v0.1.8) (2026-11-18)
 
 
